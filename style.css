@@ -1,0 +1,165 @@
+/* වෘත්තීය Google-ශෛලියට ගැලපෙන මූලික විලාසිතා */
+body {
+    font-family: 'Roboto', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f9fc; /* ඉතා ලා අළු පසුබිම */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.chat-container {
+    background-color: #ffffff;
+    border-radius: 20px; /* වඩාත් වටකුරු මායිම් */
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12); /* සියුම් සෙවනැල්ල */
+    width: 90%;
+    max-width: 750px; /* පළල වැඩි කිරීම */
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* Header විලාසිතා */
+.chat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    border-bottom: 1px solid #e0e0e0;
+    background-color: #ffffff; /* සුදු පැහැති Header */
+    color: #3c4043; /* තද අළු පාට අකුරු */
+}
+
+.chat-header h1 {
+    margin: 0;
+    font-size: 1.6em;
+    font-weight: 500;
+}
+
+#history-button {
+    background: none;
+    color: #1a73e8; /* Google Blue */
+    border: 1px solid #d4d4d4;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.3s;
+}
+
+#history-button:hover {
+    background-color: #e8f0fe; /* ලා නිල් hover */
+}
+
+/* Chat Box විලාසිතා */
+.chat-box {
+    flex-grow: 1;
+    overflow-y: auto;
+    padding: 20px 30px; /* වැඩි ඉඩක් ලබා දීම */
+    background-color: #ffffff;
+}
+
+/* පණිවිඩ සඳහා විලාසිතා */
+.message {
+    display: flex;
+    margin-bottom: 20px; /* පණිවිඩ අතර වැඩි ඉඩක් */
+    align-items: flex-start;
+}
+
+.message p {
+    padding: 12px 18px;
+    border-radius: 18px; /* සුමට වටකුරු මායිම් */
+    max-width: 80%;
+    line-height: 1.5;
+    word-wrap: break-word;
+    margin: 0;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1); /* සියුම් පණිවිඩ සෙවනැල්ල */
+}
+
+.user-message {
+    justify-content: flex-end; 
+}
+
+.user-message p {
+    background-color: #e8f0fe; /* ලා නිල් (Google Blue Light) */
+    color: #202124;
+    /* දකුණු කෙළවර තව ටිකක් තියුණු කරයි */
+    border-bottom-right-radius: 4px; 
+}
+
+.bot-message {
+    justify-content: flex-start; 
+}
+
+.bot-message p {
+    background-color: #f1f3f4; /* ඉතා ලා අළු */
+    color: #202124;
+    /* වම් කෙළවර තව ටිකක් තියුණු කරයි */
+    border-bottom-left-radius: 4px; 
+}
+
+/* Input Area Wrapper (පහළ කොටස) */
+.input-area-wrapper {
+    padding: 15px 30px 20px 30px;
+    border-top: 1px solid #e0e0e0;
+    background-color: #ffffff;
+}
+
+.input-container {
+    display: flex;
+    align-items: center;
+    border: 1px solid #dadce0;
+    border-radius: 25px; /* Gemini style වටකුරු ආදාන පෙට්ටිය */
+    padding: 8px 15px;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08); /* මදක් ගැඹුරු සෙවනැල්ල */
+    transition: box-shadow 0.2s;
+}
+
+.input-container:focus-within {
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.2);
+    border-color: #c4c4c4;
+}
+
+#user-input {
+    flex-grow: 1;
+    padding: 5px 10px;
+    border: none;
+    outline: none;
+    font-size: 1em;
+    background: transparent;
+}
+
+.icon-button {
+    background: none;
+    border: none;
+    color: #5f6368; /* අළු පැහැති අයිකන */
+    cursor: pointer;
+    font-size: 1.1em;
+    padding: 8px;
+    margin-left: 5px;
+    border-radius: 50%; /* බොත්තම් වටකුරු කිරීම */
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.icon-button:hover {
+    background-color: #f1f3f4;
+    color: #202124;
+}
+
+#send-button {
+    color: #1a73e8; /* යැවීමේ බොත්තම නිල් පාට කිරීම */
+}
+
+#send-button:hover {
+    background-color: #e8f0fe;
+    color: #1a73e8;
+}
+
+.error-message {
+    color: #d93025;
+    text-align: center;
+    padding-top: 5px;
+    font-size: 0.85em;
+}

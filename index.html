@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AK ai චැට්</title> <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="chat-container">
+        <header class="chat-header">
+            <h1>AK ai</h1> <button id="history-button" title="පෙර සංවාද පටවන්න">
+                <i class="fas fa-history"></i> ඉතිහාසය
+            </button>
+        </header>
+        
+        <div class="chat-box" id="chat-box">
+            </div>
+
+        <div class="input-container">
+            <input type="file" id="file-input" style="display: none;" accept="image/*, .pdf">
+            <button id="attach-button" class="icon-button" title="ගොනුවක් අමුණන්න">
+                <i class="fas fa-paperclip"></i>
+            </button>
+            <input type="text" id="user-input" placeholder="ඔබේ පණිවිඩය මෙහි ටයිප් කරන්න...">
+            <button id="send-button" class="icon-button">
+                <i class="fas fa-paper-plane"></i> යවන්න
+            </button>
+        </div>
+        
+        <p class="error-message" id="error-message"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
